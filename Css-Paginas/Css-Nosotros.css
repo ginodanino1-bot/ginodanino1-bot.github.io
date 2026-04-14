@@ -1,0 +1,199 @@
+:root {
+  --Color-principal: #03148a;
+  --Color-Secundario: #192b65;
+  --La-linea-amarilla: #fbc02d;
+  --Transicion: all 0.3s ease;
+}
+
+body {
+  background-color: #f4f7f9;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Nav */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 5%;
+  background: #fff;
+  border-bottom: 4px solid var(--La-linea-amarilla);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: var(--Transicion);
+}
+
+.logo-img {
+  height: 90px;
+  width: auto;
+  transition: transform 0.3s ease;
+}
+
+.logo-img:hover {
+  transform: scale(1.03);
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  margin-left: auto;
+}
+
+.nav-links li {
+  margin-left: 45px;
+  position: relative;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--Color-principal);
+  font-weight: 800;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: var(--Transicion);
+  position: relative;
+  display: inline-block;
+}
+
+.nav-links > li > a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 3px;
+  bottom: -6px;
+  left: 0;
+  background-color: var(--La-linea-amarilla);
+  transition: width 0.3s ease;
+}
+
+.nav-links > li:hover > a::after {
+  width: 100%;
+}
+
+.nav-links a:hover {
+  color: var(--Color-Secundario);
+}
+
+/* El Hover */
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #ffffff;
+  min-width: 220px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.1);
+  list-style: none;
+  padding: 10px 0;
+  margin: 0;
+  border-top: 3px solid var(--La-linea-amarilla);
+  z-index: 1100;
+  text-align: left;
+}
+
+.dropdown-content li {
+  margin-left: 0 !important;
+  width: 100%;
+}
+
+.dropdown-content a {
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--Color-principal);
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  transition: background 0.2s;
+}
+
+.dropdown-content a:hover {
+  background-color: #f0f0f0;
+  color: var(--Color-Secundario);
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* El Fondo */
+.hero-section {
+  background: linear-gradient(rgba(0, 47, 135, 0.752), rgba(0, 47, 135, 0.648)),
+    url("/Imagenes/Logo_La_Salle.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  border-top: 2px solid var(--La-linea-amarilla);
+  border-bottom: 2px solid var(--La-linea-amarilla);
+}
+
+/* Autores */
+.author-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-top: 5px solid var(--color-principal);
+}
+
+.author-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.profile-img-circle {
+  width: 100px;
+  height: 100px;
+  background-color: #f0f4f8;
+  border-radius: 50%;
+  margin: 0 auto 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid var(--la-linea-amarilla);
+}
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+  #mainCarousel {
+    height: auto;
+  }
+  .logo-img {
+    height: 50px;
+    width: auto;
+  }
+  .nav-links a {
+    font-size: 0.95rem;
+  }
+  .nav-links li {
+    margin-left: 20px;
+  }
+  .carousel-caption-custom h1 {
+    font-size: 2.5rem;
+  }
+  .footer-banner {
+    font-size: 1.4rem;
+  }
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Buscador de Centros</title>
+    <link rel="stylesheet" href="Css-Paginas/Css-Buscador.css">
+    <script src="Script del Buscador/script.js" defer></script>
+</head>
+<body>
+    <nav class="navbar">
+        <img
+          src="Imagenes/Logo_La_Salle.jpg"
+          alt="Logo La Salle"
+          class="logo-img"/>
+        <ul class="nav-links">
+          <li><a href="Indice.html">Inicio</a></li>
+          <li><a href="Nosotros.html">Nosotros</a></li>
+          <li><a href="Buscador.html">Buscar:</a></li>
+          <li class="dropdown">
+            <a href="#">Proyectos</a>
+            <ul class="dropdown-content">
+              <li><a href="Pagina-ref.html">Rayo MQueen</a></li>
+              <li><a href="Proyecto Lázaro.html">Proyecto Lázaro</a></li>
+              <li><a href="Operación Kilo.html">Operación Kilo</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    <div class="filtros-container">
+        <input type="text" id="input-busqueda" placeholder="Buscar por centro o acción...">
+
+        <select id="select-centro">
+            <option value="">Todos los Centros</option>
+        </select>
+
+        <select id="select-accion">
+            <option value="">Todas las Acciones</option>
+        </select>
+
+        <button id="btn-buscar">Buscar</button>
+    </div>
+
+    <div id="cards-container" class="cards-grid"></div>
+</body>
+</html>

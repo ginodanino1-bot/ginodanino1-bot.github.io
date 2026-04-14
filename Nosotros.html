@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Acerca de Nosotros</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="Css-Paginas/Css-Nosotros.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <img
+        src="Imagenes/Logo_La_Salle.jpg"
+        alt="Logo La Salle"
+        class="logo-img"
+      />
+      <ul class="nav-links">
+        <li><a href="Indice.html">Inicio</a></li>
+        <li><a href="Nosotros.html">Nosotros</a></li>
+        <li><a href="Buscador.html">Buscar:</a></li>
+        <li class="dropdown">
+          <a href="#">Proyectos</a>
+          <ul class="dropdown-content">
+            <li><a href="Pagina-ref.html">Rayo MQueen</a></li>
+            <li><a href="Proyecto Lázaro.html">Proyecto Lázaro</a></li>
+            <li><a href="Operación Kilo.html">Operación Kilo</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Encabezado -->
+    <header class="hero-section text-center px-4">
+      <div>
+        <h1 class="text-4xl font-bold uppercase tracking-widest mb-2">
+          Autores del Trabajo
+        </h1>
+        <div class="h-1 w-20 bg-[#ffcc00] mx-auto mb-4"></div>
+        <p class="text-lg opacity-90">Estudiantes de Madrid y de Barcelona</p>
+      </div>
+    </header>
+    <main class="container mx-auto px-6 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Bloque Gino -->
+        <div class="author-card bg-white p-8 rounded-lg shadow-sm text-center">
+          <div class="profile-img-circle">
+            <i class="fas fa-user-tie text-4xl text-blue-800"></i>
+          </div>
+          <h2 class="text-xl font-bold text-gray-800 mb-1">Gino</h2>
+          <p class="text-blue-700 text-sm font-semibold mb-4">
+            Estudiante de 1º ASIR en Madrid
+          </p>
+        </div>
+        <!-- Bloque Izan -->
+        <div class="author-card bg-white p-8 rounded-lg shadow-sm text-center">
+          <div class="profile-img-circle">
+            <i class="fas fa-user-gear text-4xl text-blue-800"></i>
+          </div>
+          <h2 class="text-xl font-bold text-gray-800 mb-1">Izan</h2>
+          <p class="text-blue-700 text-sm font-semibold mb-4">
+            Estudiante de 1º ASIR en Madrid
+          </p>
+        </div>
+        <!-- Bloque Kevin -->
+        <div class="author-card bg-white p-8 rounded-lg shadow-sm text-center">
+          <div class="profile-img-circle">
+            <i class="fas fa-user-check text-4xl text-blue-800"></i>
+          </div>
+          <h2 class="text-xl font-bold text-gray-800 mb-1">Kevin</h2>
+          <p class="text-blue-700 text-sm font-semibold mb-4">
+            Estudiante de 1º DAW en Barcelona
+          </p>
+        </div>
+      </div>
+    </main>
+    <footer class="bg-gray-100 py-8 text-center border-t border-gray-200">
+      <p class="text-gray-500 text-sm">
+        2026 Proyecto de Marcas - La Salle Institución
+      </p>
+    </footer>
+  </body>
+</html>
